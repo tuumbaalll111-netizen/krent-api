@@ -1,9 +1,9 @@
 <?php
-$host = "mysql.railway.internal";
+$host = "zephyr.proxy.rlwy.net";
 $user = "root";
-$pass = "eNrVkTRpchoQehDuskTAIoZrNBfwJLsI";
+$pass = "thiPTgOxUkpxLDSFjNYpnUmQohhEBxXk";
 $db   = "railway";
-$port = 3306;
+$port = 57842;
 
 $conn = new mysqli($host, $user, $pass, $db, $port);
 
